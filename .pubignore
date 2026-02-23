@@ -1,0 +1,24 @@
+# Files and directories to ignore when publishing to pub.dev
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Build outputs
+build/
+.dart_tool/
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+PUBLISHING.md
+README_TR.md
+
+# Other
+.DS_Store
+*.log
