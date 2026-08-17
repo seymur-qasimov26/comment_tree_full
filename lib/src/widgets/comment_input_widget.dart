@@ -177,7 +177,7 @@ class _CommentInputWidgetState extends State<CommentInputWidget> {
                   children: [
                     Expanded(
                       child: Text(
-                        'Replying to ${widget.replyToName}',
+                        '${widget.config.replyingToText} ${widget.replyToName}',
                         style: TextStyle(
                           fontSize: 12,
                           color: theme.userNameColor,

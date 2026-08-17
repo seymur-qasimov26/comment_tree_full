@@ -186,7 +186,7 @@ class CommentNodeWidget extends StatelessWidget {
                     TextStyle(fontSize: 12, color: theme.commentTextColor),
                 children: [
                   TextSpan(
-                    text: 'Reply to: ',
+                    text: '${config.replyToText}: ',
                     style: TextStyle(color: theme.timeColor),
                   ),
                   TextSpan(
@@ -336,8 +336,8 @@ class CommentNodeWidget extends StatelessWidget {
         padding: EdgeInsets.only(left: config.levelSpacing + 4),
         child: Text(
           comment.remainingReplies == 1
-              ? 'Load 1 more reply'
-              : 'Load ${comment.remainingReplies} more replies',
+              ? config.load1MoreReplyText
+              : config.loadMoreRepliesText.replaceAll('{0}', '${comment.remainingReplies}'),
           style: theme.readMoreTextStyle ??
               TextStyle(
                 fontSize: 11,

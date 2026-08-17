@@ -105,7 +105,7 @@ class _CommentTreeWidgetState extends State<CommentTreeWidget> {
             Padding(
               padding: const EdgeInsets.all(32.0),
               child: Text(
-                'No comments yet',
+                widget.config.noCommentsYetText,
                 style: TextStyle(
                   color: theme.timeColor,
                   fontSize: 16,

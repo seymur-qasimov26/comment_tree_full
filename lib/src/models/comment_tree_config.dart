@@ -30,6 +30,21 @@ class CommentTreeConfig {
   /// Text for "Save" button
   final String saveText;
 
+  /// Text for "Replying to" above input
+  final String replyingToText;
+
+  /// Text for "Reply to" in node
+  final String replyToText;
+
+  /// Text for "No comments yet"
+  final String noCommentsYetText;
+
+  /// Text for "Load 1 more reply" in placeholder
+  final String load1MoreReplyText;
+
+  /// Text for "Load {0} more replies" in placeholder
+  final String loadMoreRepliesText;
+
   /// Placeholder text for comment input
   final String commentInputPlaceholder;
 
@@ -112,6 +127,11 @@ class CommentTreeConfig {
     this.deleteText = 'Delete',
     this.cancelText = 'Cancel',
     this.saveText = 'Save',
+    this.replyingToText = 'Replying to',
+    this.replyToText = 'Reply to',
+    this.noCommentsYetText = 'No comments yet',
+    this.load1MoreReplyText = 'Load 1 more reply',
+    this.loadMoreRepliesText = 'Load {0} more replies',
     this.commentInputPlaceholder = 'Write a comment...',
     this.anonymousUserText = 'Anonymous User',
     this.showReactions = true,
@@ -148,6 +168,11 @@ class CommentTreeConfig {
     String? deleteText,
     String? cancelText,
     String? saveText,
+    String? replyingToText,
+    String? replyToText,
+    String? noCommentsYetText,
+    String? load1MoreReplyText,
+    String? loadMoreRepliesText,
     String? commentInputPlaceholder,
     String? anonymousUserText,
     bool? showReactions,
@@ -183,6 +208,11 @@ class CommentTreeConfig {
       deleteText: deleteText ?? this.deleteText,
       cancelText: cancelText ?? this.cancelText,
       saveText: saveText ?? this.saveText,
+      replyingToText: replyingToText ?? this.replyingToText,
+      replyToText: replyToText ?? this.replyToText,
+      noCommentsYetText: noCommentsYetText ?? this.noCommentsYetText,
+      load1MoreReplyText: load1MoreReplyText ?? this.load1MoreReplyText,
+      loadMoreRepliesText: loadMoreRepliesText ?? this.loadMoreRepliesText,
       commentInputPlaceholder: commentInputPlaceholder ?? this.commentInputPlaceholder,
       anonymousUserText: anonymousUserText ?? this.anonymousUserText,
       showReactions: showReactions ?? this.showReactions,
